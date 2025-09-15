@@ -2,6 +2,7 @@
 Pretty bad autoclicker for Linux
 
 screenshot (its so crap that input trigger key doesnt work LOL):
+
 <img width="161" height="292" alt="image" src="https://github.com/user-attachments/assets/80e2d2f4-8a9f-4061-9fb1-978f74f2d4c9" />
 
 ## Features:
